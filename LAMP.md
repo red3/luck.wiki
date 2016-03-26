@@ -2,7 +2,7 @@
 
 Quick jump:
 
-* [Install LAMP](Install LAMP)
+* [Install LAMP](#Install LAMP)
 
 ## Install LAMP
 
