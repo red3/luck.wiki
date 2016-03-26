@@ -2,12 +2,12 @@
 
 Quick jump:
 
-* [Install LAMP](#He-he)
+* [Install LAMP](#install-lamp)
 * [Config Apache](#Config-Apache)
 * [To test LAMP web server](#To-test-LAMP-web-server)
 
 
-## [He-he](InstallLamp)
+## [install-lamp](InstallLamp)
 
 * To ensure that all of your software packages are up to date
 ```
