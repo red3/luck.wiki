@@ -4,6 +4,7 @@
 ```
 sudo yum update -y
 ```
+
 2. install the Apache web server, MySQL, and PHP software packages
 ```
 sudo yum install -y httpd24 php56 mysql55-server php56-mysqlnd
