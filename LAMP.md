@@ -1,5 +1,9 @@
 > [Wiki](Home) ▸ **[[运维]]** ▸ **LAMP**
 
+Quick jump:
+
+* [Install LAMP](Install LAMP)
+
 ## Install LAMP
 
 * To ensure that all of your software packages are up to date
