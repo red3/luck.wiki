@@ -2,7 +2,7 @@
 
 Quick jump:
 
-* [Install LAMP](#installLamp)
+* [Install LAMP](#Install LAMP)
 * [Config Apache](#Config-Apache)
 * [To test LAMP web server](#To-test-LAMP-web-server)
 
