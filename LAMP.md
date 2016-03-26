@@ -2,12 +2,12 @@
 
 Quick jump:
 
-* [Install LAMP](#Install LAMP)
-* [Config Apache](#Config Apache)
-* [To test LAMP web server](#To test LAMP web server)
+* [Install LAMP](#Install-LAMP)
+* [Config Apache](#Config-Apache)
+* [To test LAMP web server](#To-test-LAMP-web-server)
 
 
-## Install LAMP
+## [Install LAMP](Install-LAMP)
 
 * To ensure that all of your software packages are up to date
 ```
@@ -39,7 +39,7 @@ drwxr-xr-x 2 root root 4096 Jan  6  2012 html
 drwxr-xr-x 3 root root 4096 Aug  7 00:02 icons
 ```
 
-## Config Apache
+## [Config Apache](Config-Apache)
 
 ### to allow a new user(not the root user) to manipulate files in Apache document root
 
