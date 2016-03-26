@@ -6,7 +6,8 @@ Quick jump:
 * [Config Apache](#config-apache)
 * [To test LAMP web server](#to-test-lamp-web-server)
 * [To Secure The MySQL Server](#to-secure-the-mysql-server)
-* [Install phpMyAdmin](#install-phpMyAdmin)
+* [Install phpMyAdmin](#install-phpmyadmin)
+* [Related-topic](#related-topic)
 
 
 ## [install-lamp](InstallLamp)
@@ -107,7 +108,7 @@ sudo service mysqld stop
 sudo chkconfig mysqld on
 ```
 
-## install-phpMyAdmin
+## install-phpmyadmin
 
 phpMyAdmin is a web-based database management tool that you can use to view and edit the MySQL databases on your VPS. Follow the steps below to install and configure phpMyAdmin on your Linux instance.
 
@@ -133,7 +134,7 @@ sudo service httpd restart
 http://my.public.ip.com/phpmyadmin
 ```
 
-## Related topic
+## related-topic
 
 For more information about the commands and software used in this topic, go to the following web pages:
 
