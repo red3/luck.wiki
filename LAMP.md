@@ -3,8 +3,10 @@
 Quick jump:
 
 * [Install LAMP](#install-lamp)
-* [Config Apache](#Config-Apache)
-* [To test LAMP web server](#To-test-LAMP-web-server)
+* [Config Apache](#config-apache)
+* [To test LAMP web server](#to-test-lamp-web-server)
+* [To Secure The MySQL Server](#to-secure-the-mysql-server)
+* [Install phpMyAdmin](#install-phpMyAdmin)
 
 
 ## [install-lamp](InstallLamp)
@@ -39,7 +41,7 @@ drwxr-xr-x 2 root root 4096 Jan  6  2012 html
 drwxr-xr-x 3 root root 4096 Aug  7 00:02 icons
 ```
 
-## [Config-Apache](Config-Apache)
+## [config-apache](Config-Apache)
 
 ### to allow a new user(not the root user) to manipulate files in Apache document root
 
@@ -69,7 +71,7 @@ find /var/www -type f -exec sudo chmod 0664 {} \;
 
 Now the new user (and any future members of the www group) can add, delete, and edit files in the Apache document root. Now you are ready to add content, such as a static website or a PHP application.
 
-## To test LAMP web server
+## to-test-lamp-web-server
 
 If your server is installed and running, and your file permissions are set correctly, your ec2-user account should be able to create a simple PHP file in the /var/www/html directory that will be available from the Internet.
 
@@ -86,7 +88,8 @@ http://my.public.dns.amazonaws.com/phpinfo.php
 rm /var/www/html/phpinfo.php
 ```
 
-## To secure the MySQL server
+## to-secure-the-mysql-server
+
 * Start the MySQL server
 ```
 sudo service mysqld start
@@ -104,7 +107,7 @@ sudo service mysqld stop
 sudo chkconfig mysqld on
 ```
 
-## Install phpMyAdmin
+## install-phpMyAdmin
 
 phpMyAdmin is a web-based database management tool that you can use to view and edit the MySQL databases on your VPS. Follow the steps below to install and configure phpMyAdmin on your Linux instance.
 
