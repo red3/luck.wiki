@@ -3,6 +3,9 @@
 Quick jump:
 
 * [Install LAMP](#Install LAMP)
+* [Config Apache](#Config Apache)
+* [To test LAMP web server](#To test LAMP web server)
+
 
 ## Install LAMP
 
@@ -64,7 +67,7 @@ find /var/www -type d -exec sudo chmod 2775 {} \;
 find /var/www -type f -exec sudo chmod 0664 {} \;
 ```
 
-Now ec2-user (and any future members of the www group) can add, delete, and edit files in the Apache document root. Now you are ready to add content, such as a static website or a PHP application.
+Now the new user (and any future members of the www group) can add, delete, and edit files in the Apache document root. Now you are ready to add content, such as a static website or a PHP application.
 
 ## To test LAMP web server
 
