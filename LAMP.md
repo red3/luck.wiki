@@ -1,1 +1,2 @@
-> [Wiki](Home) ▸ **运维** ▸ **LAMP**
+> [Wiki](Home) ▸ **[[运维]]** ▸ **LAMP**
+
