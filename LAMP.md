@@ -19,7 +19,7 @@ sudo yum update -y
 ```
 
 * install the Apache web server, MySQL, and PHP software packages on the CentOS
-```
+``` bash
 sudo yum install -y httpd php mysql-server php-mysql
 # while on the other platform you may need:
 # sudo yum install -y httpd24 php56 mysql55-server php56-mysqlnd
