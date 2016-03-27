@@ -4,6 +4,7 @@ Quick jump:
 
 * [Install LAMP](#install-lamp)
 * [Config Apache](#config-apache)
+* [Config Iptables](#config-iptables)
 * [To test LAMP web server](#to-test-lamp-web-server)
 * [To Secure The MySQL Server](#to-secure-the-mysql-server)
 * [Install phpMyAdmin](#install-phpmyadmin)
@@ -17,9 +18,11 @@ Quick jump:
 sudo yum update -y
 ```
 
-* install the Apache web server, MySQL, and PHP software packages
+* install the Apache web server, MySQL, and PHP software packages on the CentOS
 ```
-sudo yum install -y httpd24 php56 mysql55-server php56-mysqlnd
+sudo yum install -y httpd php mysql-server php-mysql
+# while on the other platform you may need:
+# sudo yum install -y httpd24 php56 mysql55-server php56-mysqlnd
 ```
 * start the Apache web server
 ```
@@ -72,6 +75,17 @@ find /var/www -type f -exec sudo chmod 0664 {} \;
 
 Now the new user (and any future members of the www group) can add, delete, and edit files in the Apache document root. Now you are ready to add content, such as a static website or a PHP application.
 
+## config-iptables
+
+You cannot check if Apache is running properly by visiting the IP address of your VPS from your browser, as the firewall will block your visit by default(may be).
+
+So, if it is, open port 80 to make your web server accessible:
+```
+/sbin/iptables -I INPUT -p tcp --dport 80 -j ACCEPT
+/etc/rc.d/init.d/iptables save
+```
+
+You need to open port 80 to make your web server accessible:
 ## to-test-lamp-web-server
 
 If your server is installed and running, and your file permissions are set correctly, your ec2-user account should be able to create a simple PHP file in the /var/www/html directory that will be available from the Internet.
@@ -97,7 +111,9 @@ sudo service mysqld start
 ```
 * Run mysql_secure_installation
 ```
-sudo mysql_secure_installation
+/usr/bin/mysql_secure_installation
+# where on the other platform you may need:
+# sudo mysql_secure_installation
 ```
 * (Optional) Stop the MySQL server if you do not plan to use it right away. You can restart the server when you need it again.
 ```
